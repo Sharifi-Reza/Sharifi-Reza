@@ -30,13 +30,12 @@ I study electronics at Sharif University of Technology. I design digital hardwar
 | [Architecture-Aware-Matrix-Multiplication-Optimization](https://github.com/Sharifi-Reza/Architecture-Aware-Matrix-Multiplication-Optimization) | Matrix multiplication in C made about 114× faster with cache blocking, AVX and OpenMP |
 | [monitoring-system-orangepi](https://github.com/Sharifi-Reza/monitoring-system-orangepi) | Security camera system on an Orange Pi with a hand-written HTTPS server in C, MQTT and SQLite |
 
-**Machine learning and software**
+**Machine learning**
 
 | Project | What it is |
 | --- | --- |
 | [Sign-Language-Recognition-with-CNNs](https://github.com/Sharifi-Reza/Sign-Language-Recognition-with-CNNs--Architecture-Study-Transfer-Learnin) | A 243k-parameter CNN reaches 98.7%, against 99.7% for a ResNet18 with 46× more parameters |
 | [cardio-visualization](https://github.com/Sharifi-Reza/cardio-visualization) · [cardio-detector](https://github.com/Sharifi-Reza/cardio-detector) | Cleaning, exploring and modelling a cardiovascular health dataset |
-| [phase2_oop](https://github.com/Sharifi-Reza/phase2_oop) | Circuit simulator in C++ with a schematic editor. Built with [Bahar004](https://github.com/Bahar004) |
 
 ## Tools
 
