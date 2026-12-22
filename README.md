@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Mohammadreza Sharifi. Digital design, computer architecture, ML on hardware. Electrical Engineering, Sharif University of Technology." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sharifi-Reza/Sharifi-Reza/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sharifi-Reza/Sharifi-Reza/main/assets/banner-light.svg" alt="Mohammadreza Sharifi. Digital design, computer architecture, ML on hardware. Electrical Engineering, Sharif University of Technology." width="100%">
 </picture>
 
 I study electronics at Sharif University of Technology. I design digital hardware in Verilog and measure how well it works, and most of my projects sit where circuits, processors and neural networks meet.
