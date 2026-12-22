@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/Sharifi-Reza/Sharifi-Reza/main/assets/banner-light.svg" alt="Mohammadreza Sharifi. Digital design, computer architecture, ML on hardware. Electrical Engineering, Sharif University of Technology." width="100%">
 </picture>
 
-I study electronics at Sharif University of Technology. I design digital hardware in Verilog and measure how well it works, and most of my projects sit where circuits, processors and neural networks meet.
+I study electronics at Sharif University of Technology. I design digital hardware in Verilog and take it from idea to tested design, and most of my projects sit where circuits, processors and neural networks meet.
 
 ## Featured: INT8 systolic array accelerator
 
